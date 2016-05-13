@@ -31,6 +31,19 @@ Traceback (most recent call last):
   File "PyPDF2/pdf.py", line 1131, in getNumPages
 PdfReadError: File has not been decrypted
 
+also 
 
+Exception in thread Thread-1:
+Traceback (most recent call last):
+  File "threading.py", line 801, in __bootstrap_inner
+  File "threading.py", line 754, in run
+  File "comicstreamerlib/monitor.py", line 82, in mainLoop
+  File "comicstreamerlib/monitor.py", line 264, in dofullScan
+  File "comicstreamerlib/monitor.py", line 194, in getComicMetadata
+  File "comicstreamerlib/utils.py", line 171, in resize
+  File "PIL/Image.py", line 1798, in thumbnail
+  File "PIL/Image.py", line 1538, in resize
+  File "PIL/ImageFile.py", line 218, in load
+IOError: image file is truncated (5 bytes not processed)
 
 http://stackoverflow.com/questions/26242952/pypdf-2-decrypt-not-working/26243460
