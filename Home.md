@@ -1,5 +1,7 @@
 He!
 
+Is skips *.bmp files (does not scan no warning)
+
 It crashes on encrypted pdf, see https://github.com/beville/ComicStreamer/issues/37
 
 No error handling round
@@ -31,7 +33,7 @@ Traceback (most recent call last):
   File "PyPDF2/pdf.py", line 1131, in getNumPages
 PdfReadError: File has not been decrypted
 
-also 
+also same for broken images....
 
 Exception in thread Thread-1:
 Traceback (most recent call last):
