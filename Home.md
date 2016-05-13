@@ -31,3 +31,6 @@ Traceback (most recent call last):
   File "PyPDF2/pdf.py", line 1131, in getNumPages
 PdfReadError: File has not been decrypted
 
+
+
+http://stackoverflow.com/questions/26242952/pypdf-2-decrypt-not-working/26243460
